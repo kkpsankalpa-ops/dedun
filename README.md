@@ -55,4 +55,4 @@ It runs on Android 7 and newer, on phones and tablets. To update, install the ne
 
 ---
 
-Made by **VEXURØ**. A personal project, not a bank and not financial advice.
+Designed and made by **[VEXURØ](https://github.com/kkpsankalpa-ops)**. A personal project, not a bank and not financial advice.
