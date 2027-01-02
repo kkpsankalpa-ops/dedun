@@ -19,19 +19,27 @@ Dedun is a money app for Android. Tell it what comes in and what goes out, and i
 - **Evening.** See how the day went, and how long your money will last.
 - **Sunday.** A short look back at your week.
 
-## Ask him anything about your money
+## Ask anything about your money
 
 > **You:** what if I spend 300 more a week
 >
 > **Dedun:** Rs. 300 more a week costs about Rs. 1,300 a month, or Rs. 15,600 in a year. Your money would last about 23 days instead of 25.
 
-He can also add an entry ("lunch 450") or change the app for you, and he always asks first. He lives inside the phone too, so your questions go nowhere.
+Dedun can also add an entry ("lunch 450") or change the app for you, and it always asks first. It all happens on the phone, so your questions go nowhere. A small black cat sits on your cards. Tap it to ask.
 
 ## Make it yours
 
-Twelve themes, most with a day and a night, and nine widgets for your home screen. The mountains follow the real sun, the tree grows, and you can put your own photo behind it all.
+Fourteen themes, most with a day and a night, and nine widgets for your home screen. The mountains follow the real sun, the tree grows, the cosy room lights its lamp, and you can put your own photo behind it all.
 
-![The twelve themes, and some of the widgets](pictures/looks.jpg)
+![The fourteen themes, and some of the widgets](pictures/looks.jpg)
+
+## New in 6.6
+
+- **Quick report.** Your month in two seconds.
+- **Money day plan.** When money comes, it is shared over the days until the next.
+- **Wait a day.** Not sure about buying it? Dedun asks again tomorrow.
+- **Just this once.** A gift or a trip, shared over the year.
+- **New or before.** Liked an old look better? Every new one has a switch.
 
 ## And the serious things
 
@@ -47,7 +55,7 @@ A passbook of every entry, monthly reports, budgets, bills, reminders and goals.
 
 ## Get it
 
-1. Download **[Dedun 6.3.0](https://kkpsankalpa-ops.github.io/dedun/Dedun-6.3.0.apk)** on your phone (about 58 MB).
+1. Download **[Dedun 6.6.1](https://kkpsankalpa-ops.github.io/dedun/Dedun-6.6.1.apk)** on your phone (about 60 MB).
 2. Open the file. Your phone may ask if this browser can install apps. Allow it.
 3. Tap Install.
 
